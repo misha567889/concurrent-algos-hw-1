@@ -5,9 +5,12 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel && PARLAY_NUM_THREADS=4 ./build/bench
 ```
 
+Лог тестов с моего ноута (впечатляет):
+```
+OK
+```
 
-
-Лог с моего ноута:
+Лог бенчмарка с моего ноута:
 ```
 generating
 sorting
